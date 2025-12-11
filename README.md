@@ -4,7 +4,7 @@ A real time messaging & video calling application with using Agora SDK which inc
 Live Demo: 
 
 # Installation
-* 1 - clone repo https://github.com/janmajay6/Vibe](https://github.com/subhasis-456/vibe.git
+* 1 - clone repo https://github.com/subhasis-456/vibe.git
 * 2 - Create an account on agora.io and create an app to generate an APP ID
 * 3 - Update APP ID, Temp Token and Channel Name in room_rtc.js
 ```javascript
